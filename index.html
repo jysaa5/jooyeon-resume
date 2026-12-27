@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="description" content="김주연의 이력서. 운영 도구와 CMS, AI 콘텐츠 제작 서비스를 개발하는 프론트엔드 엔지니어." />
+    <meta name="description" content="김주연의 이력서. 금융 AI 챗봇, 운영 도구와 CMS, AI 콘텐츠 제작 서비스를 개발하는 Front-end 엔지니어." />
     <meta name="theme-color" content="#faf9fe" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>김주연 / Front-end Engineer</title>
@@ -17,7 +17,7 @@
           <h1>김주연</h1>
           <span class="english">JooYeon Kim</span>
         </div>
-        <p class="role">사용자의 시선에서 제품을 만드는 프론트엔드 엔지니어입니다.</p>
+        <p class="role">사용자의 시선에서 제품을 만드는 Front-end 엔지니어입니다.</p>
         <p class="intro">현재 불편을 이해하고, 무엇을 왜 만들어야 하는지 함께 고민합니다. 문제를 정의하고 해결 방법을 찾는 과정부터 개발과 개선을 지속하며, 제품의 방향을 제안하고 실행을 이끄는 역할로 넓혀가고자 합니다.</p>
         <div class="links">
           <a href="mailto:jysaa5@naver.com">jysaa5@naver.com ↗</a>
@@ -34,21 +34,21 @@
             <h3>kt cs</h3>
             <time class="date">2026.08 – 재직 중</time>
           </div>
-          <p>AICC솔루션개발팀 / 프론트엔드 개발</p>
+          <p>AICC솔루션개발팀 / Front-end 개발</p>
         </div>
         <div class="career">
           <div class="row">
             <h3>NC AI</h3>
             <span class="date">2025.02 – 2025.10</span>
           </div>
-          <p>서비스개발실 프론트엔드팀 / 프론트엔드 개발</p>
+          <p>서비스개발실 프론트엔드팀 / Front-end 개발</p>
         </div>
         <div class="career">
           <div class="row">
             <h3>NC (NCSOFT)</h3>
             <span class="date">2022.03 – 2025.01</span>
           </div>
-          <p>플랫폼개발실 프론트엔드팀 / 프론트엔드 개발</p>
+          <p>플랫폼개발실 프론트엔드팀 / Front-end 개발</p>
         </div>
         <div class="career">
           <div class="row">
@@ -69,11 +69,40 @@
         <h2>02 / 주요 프로젝트</h2>
         <article class="project">
           <div class="row">
+            <h3>우리은행 AI 챗봇 및 상담봇 재구축</h3>
+            <span class="date">2026.09 – 진행 중</span>
+          </div>
+          <p class="summary">분산된 도메인별 챗봇을 하나로 통합하는 재구축 프로젝트의 Front-end 설계 및 개발</p>
+          <p class="meta">kt cs / Front-end 1명 담당</p>
+          <ul>
+            <li><strong>AS-IS 챗봇 분석 및 도메인 통합을 위한 TO-BE 설계 진행 중</strong>. 요구사항 60건, 관련 프로젝트 9개의 통신 및 세션 구조와 WDS 사용 방식 분석</li>
+            <li>롤백 정책에 따라 빌드 플래그와 HOC 기반 기존 및 신규 챗봇 화면 전환 구현, 빌드 및 화면 이동 테스트 완료</li>
+            <li><strong>KT AIBot CMS 다이나믹 템플릿 23종의 렌더러 프로토타입 설계 중</strong>. 스키마와 미리보기 설계, 저작자 입력 지원 도구 구상</li>
+            <li>스트리밍 전용 fetch hook 방식 설계 및 로컬 목 서버와 개발망 KT Agent Connector의 SSE 수신 확인</li>
+            <li>생성형 답변을 KT AIBot CMS 다이나믹 템플릿 답변과 유사한 형태로 표시하기 위한 Markdown 렌더링 및 HTML 정제 방식 설계 중</li>
+          </ul>
+          <p class="tech">TypeScript / React / Next.js / Redux / Webpack / pnpm</p>
+        </article>
+        <article class="project">
+          <div class="row">
+            <h3>Hiqri Studio 2.0</h3>
+            <span class="date">2026.08 – 2026.09</span>
+          </div>
+          <p class="summary">컨택센터 솔루션 2.0의 Front-end 초기 아키텍처 및 공통 개발 기반 구축</p>
+          <p class="meta">kt cs / Front-end 2명 중 참여</p>
+          <ul>
+            <li><strong>Front-end 초기 아키텍처 설계 및 모노레포 기반 공통 코드 관리 구조 구축</strong></li>
+            <li>디자인 시스템 설계 및 공통 UI 컴포넌트 구축</li>
+          </ul>
+          <p class="tech">TypeScript / React / Redux / Tailwind CSS / Vite / pnpm</p>
+        </article>
+        <article class="project">
+          <div class="row">
             <h3>VARCO Gentle Words</h3>
             <span class="date">2023.04 – 2025.09</span>
           </div>
           <p class="summary">게임 채팅 유해 메시지 탐지 및 운영 시스템</p>
-          <p class="meta">NCSOFT / NC AI / B2B / 프론트엔드 1명 담당</p>
+          <p class="meta">NCSOFT / NC AI / B2B / Front-end 1명 담당</p>
           <div class="metrics">
             <div class="metric">
               <small>초기 로딩 번들</small><span><i>2.5MB →</i> 800KB</span>
@@ -101,7 +130,7 @@
             <span class="date">2025.03 – 2025.07</span>
           </div>
           <p class="summary">AI 기반 영상 제작 및 편집 플랫폼</p>
-          <p class="meta">NC AI / B2C MVP / 프론트엔드 2명 중 참여</p>
+          <p class="meta">NC AI / B2C MVP / Front-end 2명 중 참여</p>
           <ul>
             <li><strong>React Native와 Next.js WebView</strong>의 역할 및 메시지 통신 구조를 설계해 촬영, 업로드, AI 처리, 결과 확인 흐름 연결</li>
             <li>iOS와 Android의 미디어 경로 차이를 공통 파일 처리 로직으로 해결하고 Android 13/14 미디어 권한 정책에 대응</li>
@@ -117,7 +146,7 @@
             <span class="date">2024.06 – 2024.11</span>
           </div>
           <p class="summary">생성형 AI 콘텐츠 제작 플랫폼</p>
-          <p class="meta">NCSOFT / PoC / 프론트엔드 3명 중 참여</p>
+          <p class="meta">NCSOFT / PoC / Front-end 3명 중 참여</p>
           <ul>
             <li><strong>Vue Flow 노드 UI와 Konva.js 캔버스</strong>를 결합해 텍스트, 이미지, AI 생성 블록을 연결하는 워크플로우 에디터 구현</li>
             <li>Pinia로 블록 연결, 속성 변경, 라인 동기화 상태를 관리해 연결된 요소에 변경 사항 자동 반영</li>
@@ -132,7 +161,7 @@
             <span class="date">2023.08 – 2024.04</span>
           </div>
           <p class="summary">AI 뉴스 브리핑 콘텐츠 관리용 사내 운영 도구</p>
-          <p class="meta">NCSOFT / 프론트엔드 1명 담당</p>
+          <p class="meta">NCSOFT / Front-end 1명 담당</p>
           <ul>
             <li>뉴스 노출 토글과 리스트 렌더링 책임을 분리하고 변경된 항목만 갱신해 <strong>전체 리렌더링으로 인한 화면 멈춤 개선</strong></li>
             <li>부가 UI에 dynamic import 기반 코드 분할을 적용해 초기 렌더링 부담 감소</li>
@@ -144,7 +173,7 @@
       </section>
       <section id="skills">
         <h2>03 / 기술</h2>
-        <p class="summary"><strong>주요 기술</strong>　TypeScript, React, Next.js, Vue.js<br /><strong>모바일</strong>　React Native, Expo<br /><strong>상태 관리</strong>　Pinia, Zustand, TanStack Query, Recoil<br /><strong>개발 및 배포</strong>　Vite, Webpack, pnpm, Docker, GitLab CI/CD</p>
+        <p class="summary"><strong>주요 기술</strong>　TypeScript, React, Next.js, Vue.js<br /><strong>모바일</strong>　React Native, Expo<br /><strong>상태 관리</strong>　Redux, Pinia, Zustand, TanStack Query, Recoil<br /><strong>개발 및 배포</strong>　Vite, Webpack, pnpm, Docker, GitLab CI/CD</p>
       </section>
       <section id="education" class="education">
         <h2>04 / 학력 및 교육</h2>
